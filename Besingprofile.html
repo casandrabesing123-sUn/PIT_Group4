@@ -3,21 +3,181 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>Document</title>
+    <title>Casandra Besing | BSIT Student Profile</title>
+
+    <link rel="stylesheet" href="yellow-style.css">
 </head>
-<body>
-    <center>
-    <img src="https://scontent.fmnl4-3.fna.fbcdn.net/v/t39.30808-1/883891808_2449556892449420_5447524840078275691_n.jpg?stp=dst-jpg_tt6&cstp=mx2041x2048&ctp=s200x200&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeGe8kFOpLYZXaA_-wPE6S1FVkOfwkMPgq5WQ5_CQw-CrgdFTCHYrhZTwRzujA8brOag8VzEUTHFIz_2kfNE_A-H&_nc_ohc=As65ro9R0WMQ7kNvwHNA2lG&_nc_oc=AdppsDC17k_WJ9qJVs3ZhzQOaBERUuVH13YWxSEy3tbCUEpggnRn2EllfIDmxvn8SUI&_nc_zt=24&_nc_ht=scontent.fmnl4-3.fna&_nc_gid=r0SNlw4bT14qEDwh4Zz2IQ&_nc_ss=7b3a8&oh=00_AQUuyirm5tcox4WdTLtSKyCjYw6i3ghM0qebMqqNP-Brtg&oe=6B213D23" alt="CasandraBesing">
-    </center>
 
-<h1> DETAILS ABOUT MYSELF </h1>
+<header>
+    <h1>GROUP 04 · BSIT 1A</h1>
 
-<ul> 
-    <li>Complete Name: Casandra Besing</li>
-    <li>Age: 18 Years Old</li>
-    <li>Birthday: December 26, 2007</li>
-    <li>Address: Depot Purok-7 Lower Lamac Oroquieta City</li>
-</ul>
+    <nav class="bottom-navigation">
+        <a href="index.html">Home</a>
+        <a href="IT112.html">My Profile</a>
+        <a href="IT111.html">IT111</a>
+        <a href="IT112.html">IT112</a>
+    </nav>
+</header>
+
+<hr>
+
+<main>
+
+<section>
+<div class="welcome-box">
+    <h2>Welcome to My Portfolio :)</h2>
+</div>
+
+<center>
+<img src="cas.jpg" alt="Casandra Besing">
+</center>
+
+<div class="profile-info">
+<h1>CASANDRA BESING</h1>
+
+<p>BSIT 1A | Group 04</p>
+
+<p>Bachelor of Science in Information Technology</p>
+
+<h2>University of Science and Technology of Southern Philippines
+                - Oroquieta City Campus</h2>
+
+<p>Welcome to my personal student portfolio. This website showcases my academic information, 
+   programming projects for the finals, and learning experiences as an IT student.
+</p>
+</div>
+</section>
+
+<hr>
+
+<section>
+<h2>About Me</h2>
+
+<p>Hello! I'm Casandra, but you can call me Cas. I'm currently a first-year IT student who is still discovering and
+   at the same time learning the different areas of Information Technology.</p>
+
+<p>I believe that learning takes time, and I don't have to know everything right away. What matters is that I keep 
+   trying, stay curious, and never stop improving. Thank you for visiting my portfolio. I hope you enjoy exploring 
+   my work!</p>
+</section>
+
+<hr>
+
+<section>
+<h2>Student Information</h2>
+
+<p><strong>Student ID:</strong> 2026306716</p>
+
+<p><strong>Age:</strong> 18 years old</p>
+
+<p><strong>Date of Birth:</strong> December 26, 2007</p>
+
+<p><strong>Course:</strong> BS Information Technology</p>
+
+<p><strong>Section:</strong> BSIT-1A</p>
+
+<p><strong>Group:</strong> 04</p>
+
+<p><strong>Campus:</strong> USTP-Oroquieta City</p>
+</section>
+
+<hr>
+
+<section>
+<h2>01 · PROBLEM ANALYSIS</h2>
+
+<b><p>My Assigned Situation Problem</p></b>
+
+<p>A warehouse records the quantities of 10 stored materials. Create a program that analyzes the 
+   quantities and counts how many materials have 100 units or above.</p>
+</section>
+
+<section>
+    <h2>02 · SOURCE CODE</h2>
+
+    <b><p>C Programming Language - Solution</p></b>
+
+    <pre><code>#include &lt;stdio.h&gt;
+
+#include <stdio.h>
+
+int main() {
+    int quantity, count = 0;
+
+    printf("Warehouse Material Quantity Analyzer\n");
+
+    for(int i = 1; i <= 10; i++) {
+        printf("Enter quantity for material %d: ", i);
+        scanf("%d", &quantity);
+
+        if(quantity >= 100) {
+            count++;
+        }
+    }
+
+    printf("\nNumber of materials with 100 units or above: %d", count);
+
+    return 0;
+}
+</code></pre>
+
+<section1>
+<h2>03 · FINAL OUTPUT</h2>
+
+<img class="sample-output-image"
+     src="casss.png"
+     alt="Warehouse Material Quantity Analyzer C Source Code">
+
+</section1>
+
+<section>
+<h2>My Academic Subjects</h2>
+
+<article>
+<h3>IT111 - Introduction to Computing</h3>
+
+<p>This subject introduces the basic concepts of computing, computer systems, and information 
+   technology. Visit our IT111 - SENSE AND EMPATHIZE CHALLENGE.</p>
+
+<p><a href="it111.html">
+View My IT111 Introduction in Computing portfolio</a></p>   
+</article>
+
+<article>
+<h3>IT112 - Computer Programming 1</h3>
+
+<p>This subject develops programming knowledge, logical thinking, and problem-solving skills
+   through the C programming language.</p>
+
+<p><a href="it112.html">
+View My IT112 Computer Programming Portfolio</a></p>
+</article>
+</section>
+
+<hr>
+
+<section>
+<h2>My Learning Goals</h2>
+
+<p>I understand that there will be difficult lessons and mistakes along the way, but I want to use those experiences
+   to improve. My goal is to keep learning new skills, apply what I learn in real situations, and prepare myself  
+   for future opportunities in the IT field.</p>
+</section>
+
+</main>
+
+<hr>
+
+<footer>
+    <b><p>Casandra Besing</p>
+    <p>GROUP 04 · BSIT 1A</p>
+    <p>USTP Oroquieta City Campus</p>
+    <p>2026 Student Portfolio</p></b>
+    </footer>
+
+<nav class="bottom-navigation">
+    <a href="index.html">← Back to Homepage</a>
+</nav>
 
 </body>
 </html>
