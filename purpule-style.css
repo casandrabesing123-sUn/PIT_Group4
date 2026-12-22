@@ -1,0 +1,242 @@
+/* GENERAL DESIGN */
+
+body {
+    background-color: #eee8f5;
+    color: #493b58;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #a98bc5, #76558f);
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+    border: 2px solid #76558f;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(91, 60, 120, 0.20);
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 18px;
+}
+
+nav a {
+    display: inline-block;
+    color: #59416d;
+    background-color: #f4eef9;
+    text-decoration: none;
+    padding: 9px 18px;
+    margin: 5px;
+    border: 1px solid #c9b4dc;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #76558f;
+    color: white;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* SECTIONS */
+section {
+    background-color: #faf8fc;
+    border: 2px solid #d3c4e1;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(91, 60, 120, 0.10);
+}
+
+/* SECTION HEADINGS */
+section h2 {
+    color: #76558f;
+    border-bottom: 2px solid #d3c4e1;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+/* WELCOME BOX */
+.welcome-box {
+    background-color: #e5d9ef;
+    border: 2px solid #b99dce;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 22px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(91, 60, 120, 0.12);
+}
+
+.welcome-box h2 {
+    color: #604577;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* PROFILE IMAGE */
+section img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #b99dce;
+    box-shadow: 0 0 15px rgba(130, 95, 160, 0.30);
+    display: block;
+    margin: 20px auto;
+}
+
+/* PROFILE INFORMATION */
+.profile-info {
+    background-color: #eee8f5;
+    border: 2px solid #c9b4dc;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(91, 60, 120, 0.12);
+}
+
+.profile-info h3 {
+    color: #76558f;
+    margin-bottom: 8px;
+    font-size: 23px;
+}
+
+.profile-info p {
+    margin: 6px 0;
+}
+
+/* ABOUT ME */
+section:nth-of-type(2) {
+    border-top: 6px solid #a98bc5;
+}
+
+/* STUDENT INFORMATION */
+section:nth-of-type(3) {
+    border-top: 6px solid #8765a5;
+}
+
+section:nth-of-type(3) p {
+    background-color: #f0eaf6;
+    border: 1px solid #d3c4e1;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 10px 0;
+}
+
+/* SOURCE CODE DISPLAY */
+pre {
+    background-color: #f0eaf6;
+    border: 1px solid #c9b4dc;
+    border-left: 5px solid #8765a5;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+    overflow-x: auto;
+    text-align: left;
+}
+
+pre code {
+    display: block;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.8;
+    white-space: pre;
+    color: #493b58;
+    text-align: left;
+}
+
+/* SECOND PICTURE - SAMPLE OUTPUT ONLY */
+
+.sample-output-image {
+    width: 650px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 25px auto;
+    border-radius: 15px;
+}
+
+/* SUBJECTS */
+article {
+    background-color: #f0eaf6;
+    border: 1px solid #c9b4dc;
+    border-left: 5px solid #8765a5;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+article h3 {
+    color: #76558f;
+}
+
+article a {
+    color: #604577;
+    font-weight: bold;
+}
+
+/* LEARNING GOALS */
+section ul {
+    padding-left: 25px;
+}
+
+section li {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(135deg, #a98bc5, #76558f);
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+    border: 2px solid #76558f;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+/* HOVER EFFECT */
+section,
+article {
+    transition: 0.3s ease;
+}
+
+section:hover,
+article:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(91, 60, 120, 0.18);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    header {
+        padding: 18px;
+    }
+
+    .profile-info {
+        padding: 14px;
+    }
+
+}

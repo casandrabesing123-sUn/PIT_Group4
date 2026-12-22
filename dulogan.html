@@ -2,22 +2,433 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Allen L. Dulogan | BSIT Student Profile</title>
+
+<style>
+/* GENERAL DESIGN */
+
+body {
+    background-color: #d6d6d6;
+    color: #303030;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #777777, #454545);
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+    border: 2px solid #383838;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.20);
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 18px;
+}
+
+nav a {
+    display: inline-block;
+    color: #333333;
+    background-color: #eeeeee;
+    text-decoration: none;
+    padding: 9px 18px;
+    margin: 5px;
+    border: 1px solid #aaaaaa;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #454545;
+    color: white;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* SECTIONS */
+section {
+    background-color: #f5f5f5;
+    border: 2px solid #b5b5b5;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
+}
+
+/* SECTION HEADINGS */
+section h2 {
+    color: #4a4a4a;
+    border-bottom: 2px solid #b5b5b5;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+/* WELCOME BOX */
+.welcome-box {
+    background-color: #dddddd;
+    border: 2px solid #999999;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 22px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.welcome-box h2 {
+    color: #383838;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* PROFILE IMAGE */
+section img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #777777;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.25);
+    display: block;
+    margin: 20px auto;
+}
+
+/* PROFILE INFORMATION */
+.profile-info {
+    background-color: #e5e5e5;
+    border: 2px solid #aaaaaa;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.profile-info h3 {
+    color: #424242;
+    margin-bottom: 8px;
+    font-size: 23px;
+}
+
+.profile-info p {
+    margin: 6px 0;
+}
+
+/* ABOUT ME */
+section:nth-of-type(2) {
+    border-top: 6px solid #777777;
+}
+
+/* STUDENT INFORMATION */
+section:nth-of-type(3) {
+    border-top: 6px solid #555555;
+}
+
+section:nth-of-type(3) p {
+    background-color: #e8e8e8;
+    border: 1px solid #c0c0c0;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 10px 0;
+}
+
+/* SOURCE CODE DISPLAY */
+pre {
+    background-color: #e8e8e8;
+    border: 1px solid #b5b5b5;
+    border-left: 5px solid #555555;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+    overflow-x: auto;
+    text-align: left;
+}
+
+pre code {
+    display: block;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.8;
+    white-space: pre;
+    color: #303030;
+    text-align: left;
+}
+
+/* SECOND PICTURE - SAMPLE OUTPUT ONLY */
+
+.sample-output-image {
+    width: 650px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 25px auto;
+    border-radius: 15px;
+}
+
+/* SUBJECTS */
+article {
+    background-color: #e8e8e8;
+    border: 1px solid #b5b5b5;
+    border-left: 5px solid #555555;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+article h3 {
+    color: #424242;
+}
+
+article a {
+    color: #383838;
+    font-weight: bold;
+}
+
+/* LEARNING GOALS */
+section ul {
+    padding-left: 25px;
+}
+
+section li {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(135deg, #777777, #454545);
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+    border: 2px solid #383838;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+/* HOVER EFFECT */
+section,
+article {
+    transition: 0.3s ease;
+}
+
+section:hover,
+article:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    header {
+        padding: 18px;
+    }
+
+    .profile-info {
+        padding: 14px;
+    }
+
+}
+</style>
 </head>
-<body>
-    <center>
-        <img src="https://scontent.fmnl25-6.fna.fbcdn.net/v/t39.30808-6/481993141_948006180855084_3175832623472347520_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx2048x2048&ctp=s2048x2048&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeGTTd6owGCscuykXfBS2OHHaIlLJhLoA4toiUsmEugDi8KeRuSGLfhAJHgl3VPV4adqDUil3AbjtTn35nQPyb45&_nc_ohc=z0dVw5b_xj8Q7kNvwER_Nic&_nc_oc=AdpPD-R4Xf0te0Ewl4pfcAUTcInL4dlFFPUecVttzyySxU2ZBqXKljVltntbDDzZiSM&_nc_zt=23&_nc_ht=scontent.fmnl25-6.fna&_nc_gid=BV8zTeiN0-S_851_Tp1awQ&_nc_ss=7b3a8&oh=00_AQULBG-qk9wxHZHcO-a-cLYDods9Z-zddfZQL6WCPfwqJg&oe=6B213A6E" width="300" height="200" alt="allendulogan"
-    </center>
 
-    <h1> DETAILS ABOUT MYSELF :) </h1>
+<body>  
+<header>
+    <h1>GROUP 04 · BSIT 1A</h1>
 
-    <ul>
-        <li>Complete Name: Allen Dulogan</li>
-        <li>Age: 22 Years Old</li>
-        <li>Birthday: September 22, 2003</li>
-        <li>Address:Purok-6 Talic, Oroquieta City</li>
-    </ul>
-    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="IT112.html">My Profile</a>
+        <a href="IT111.html">IT111</a>
+        <a href="IT112.html">IT112</a>
+    </nav>
+</header>
+
+<hr>
+
+<main>
+
+<section>
+<div class="welcome-box">
+    <h2>Welcome to My Portfolio :]</h2>
+</div>
+
+<center>
+<img src="allen.jpg" alt="Allen L. Dulogan">
+</center>
+
+<div class="profile-info">
+<h1>ALLEN L. DULOGAN</h1>
+
+<p>BSIT 1A | Group 04</p>
+
+<p>Bachelor of Science in Information Technology</p>
+
+<h2>University of Science and Technology of Southern Philippines
+                - Oroquieta City Campus</h2>
+
+<p>Welcome to my personal student portfolio. This website showcases my academic information, 
+   programming projects for the finals, and learning experiences as an IT student.
+</p>
+</div>
+</section>
+
+<hr>
+
+<section>
+<h2>About Me</h2>
+
+<p>Hi! My name is Allen L. Dulogan, and I am currently taking Bachelor of Science in Information Technology under 
+   section BSIT 1A. I enjoy learning about technology and discovering how computers and different applications 
+   work. I am also interested in programming and designing, as these allow me to explore my creativity while 
+   learning new skills.</p>
+
+<p>As a first-year IT student, I know that there are still many things I need to understand and experience. I always 
+   try to make the most of every opportunity to gain knowledge and improve myself.</p>
+</section>
+  
+<hr>
+
+<section>
+<h2>Student Information</h2>
+
+<p><strong>Student ID:</strong> 2026307091</p>
+
+<p><strong>Age:</strong> 23 years old</p>
+
+<p><strong>Date of Birth:</strong> September 22, 2003</p>
+
+<p><strong>Course:</strong> BS Information Technology</p>
+
+<p><strong>Section:</strong> BSIT-1A</p>
+
+<p><strong>Group:</strong> 4</p>
+
+<p><strong>Campus:</strong> USTP-Oroquieta City</p>
+</section>
+
+<hr>
+
+<section>
+<h2>01 · PROBLEM ANALYSIS</h2>
+
+<b><p>My Assigned Situation Problem</p></b>
+
+<p>A laundry shop records the income from 10 customer transactions. Create a program that analyzes the income and 
+   counts how many transactions reached ₱300 or above.</p>
+</section>
+
+<section>
+    <h2>02 · SOURCE CODE</h2>
+
+    <b><p>C Programming Language - Solution</p></b>
+
+    <pre><code>#include &lt;stdio.h&gt;
+
+#include <stdio.h>
+
+int main() {
+    float income, totalIncome = 0;
+    int count = 0;
+
+    printf("LAUNDRY SHOP INCOME ANALYZER\n");
+    printf("----------------------------\n");
+
+    for (int i = 1; i <= 10; i++) {
+        printf("Enter income for transaction %d: ", i);
+        scanf("%f", &income);
+
+        totalIncome += income;
+
+        if (income >= 300) {
+            count++;
+        }
+    }
+
+    printf("\n----- TRANSACTION RESULTS -----\n");
+    printf("Total Income: P%.2f\n", totalIncome);
+    printf("Transactions with P300 or above: %d\n", count);
+
+    return 0;
+}
+</code></pre>
+
+<section1>
+<h2>03 · FINAL OUTPUT</h2>
+
+<img class="sample-output-image"
+     src="allenss.png"
+     alt="Laundry Records Analyzer C Source Code">
+
+</section1>
+
+<section>
+<h2>My Academic Subjects</h2>
+
+<article>
+<h3>IT111 - Introduction to Computing</h3>
+
+<p>This subject introduces the basic concepts of computing, computer systems, and information 
+   technology. Visit our IT111 - SENSE AND EMPATHIZE CHALLENGE.</p>
+
+<p><a href="it111.html">
+View My IT111 Introduction in Computing portfolio</a></p>   
+</article>
+
+<article>
+<h3>IT112 - Computer Programming 1</h3>
+
+<p>This subject develops programming knowledge, logical thinking, and problem-solving skills
+   through the C programming language.</p>
+
+<p><a href="it112.html">
+View My IT112 Computer Programming Portfolio</a></p>
+</article>
+</section>
+
+<hr>
+
+<section>
+<h2>My Learning Goals</h2>
+
+<p>In the future, I hope to use what I learn to create meaningful projects and develop solutions that can help other
+   people. I know the journey won't always be easy, but I'm excited to see how much I can learn and accomplish 
+   along the way.</p>
+</section>
+
+</main>
+
+<hr>
+
+<footer>
+    <b><p>Allen L. Dulogan</p>
+    <p>GROUP 04 · BSIT 1A</p>
+    <p>USTP Oroquieta City Campus</p>
+    <p>2026 Student Portfolio</p></b>
+    </footer>
+
+<nav class="bottom-navigation">
+    <a href="index.html">← Back to Homepage</a>
+</nav>
+
 </body>
 </html>
