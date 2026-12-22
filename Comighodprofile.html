@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Jashmen P. Comighod | BSIT Student Profile</title>
+
+<style>
+/* GENERAL DESIGN */
+
+body {
+    background-color: #e5dced;
+    color: #352442;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #684581, #382348);
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+    border: 2px solid #382348;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(50, 25, 70, 0.25);
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 18px;
+}
+
+nav a {
+    display: inline-block;
+    color: #503563;
+    background-color: #f0e9f5;
+    text-decoration: none;
+    padding: 9px 18px;
+    margin: 5px;
+    border: 1px solid #bca7ce;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #503263;
+    color: white;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* SECTIONS */
+section {
+    background-color: #faf8fc;
+    border: 2px solid #c9b9d6;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(50, 25, 70, 0.10);
+}
+
+/* SECTION HEADINGS */
+section h2 {
+    color: #604078;
+    border-bottom: 2px solid #c9b9d6;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+/* WELCOME BOX */
+.welcome-box {
+    background-color: #e4d8ed;
+    border: 2px solid #a990bd;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 22px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(50, 25, 70, 0.12);
+}
+
+.welcome-box h2 {
+    color: #49305f;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* PROFILE IMAGE */
+section img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #9878b1;
+    box-shadow: 0 0 15px rgba(85, 55, 115, 0.35);
+    display: block;
+    margin: 20px auto;
+}
+
+/* PROFILE INFORMATION */
+.profile-info {
+    background-color: #eee7f3;
+    border: 2px solid #bca7ce;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(50, 25, 70, 0.12);
+}
+
+.profile-info h3 {
+    color: #56376e;
+    margin-bottom: 8px;
+    font-size: 23px;
+}
+
+.profile-info p {
+    margin: 6px 0;
+}
+
+/* ABOUT ME */
+section:nth-of-type(2) {
+    border-top: 6px solid #76548f;
+}
+
+/* STUDENT INFORMATION */
+section:nth-of-type(3) {
+    border-top: 6px solid #503263;
+}
+
+section:nth-of-type(3) p {
+    background-color: #f0eaf5;
+    border: 1px solid #c9b9d6;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 10px 0;
+}
+
+/* SOURCE CODE DISPLAY */
+pre {
+    background-color: #f0eaf5;
+    border: 1px solid #c9b9d6;
+    border-left: 5px solid #503263;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+    overflow-x: auto;
+    text-align: left;
+}
+
+pre code {
+    display: block;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.8;
+    white-space: pre;
+    color: #352442;
+    text-align: left;
+}
+
+/* SECOND PICTURE - SAMPLE OUTPUT ONLY */
+
+.sample-output-image {
+    width: 650px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 25px auto;
+    border-radius: 15px;
+}
+
+/* SUBJECTS */
+article {
+    background-color: #f0eaf5;
+    border: 1px solid #c9b9d6;
+    border-left: 5px solid #503263;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+article h3 {
+    color: #56376e;
+}
+
+article a {
+    color: #49305f;
+    font-weight: bold;
+}
+
+/* LEARNING GOALS */
+section ul {
+    padding-left: 25px;
+}
+
+section li {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(135deg, #684581, #382348);
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+    border: 2px solid #382348;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+/* HOVER EFFECT */
+section,
+article {
+    transition: 0.3s ease;
+}
+
+section:hover,
+article:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(50, 25, 70, 0.20);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    header {
+        padding: 18px;
+    }
+
+    .profile-info {
+        padding: 14px;
+    }
+
+}
+</style>
+</head>
+
+<header>
+    <h1>GROUP 04 · BSIT 1A</h1>
+
+    <nav class="bottom-navigation">
+        <a href="index.html">Home</a>
+        <a href="IT112.html">My Profile</a>
+        <a href="IT111.html">IT111</a>
+        <a href="IT112.html">IT112</a>
+    </nav>
+</header>
+
+<hr>
+
+<main>
+
+<section>
+<div class="welcome-box">
+    <h2>Welcome to My Portfolio :></h2>
+</div>
+
+<center>
+<img src="jash.jpg" alt="Jashmen P. Comighod ">
+</center>
+
+<div class="profile-info">
+<h1>JASHMEN P. COMIGHOD</h1>
+
+<p>BSIT 1A | Group 04</p>
+
+<p>Bachelor of Science in Information Technology</p>
+
+<h2>University of Science and Technology of Southern Philippines
+                - Oroquieta City Campus</h2>
+
+<p>Welcome to my personal student portfolio! This website is where I share a little about myself, my experiences as
+   an IT student, the activities I've worked on, and the programming projects I've created throughout my learning 
+   journey.</p>
+
+</div>
+</section>
+
+<hr>
+
+<section>
+<h2>About Me</h2>
+
+<p>Hello! I'm Jashmen P. Comighod, a Bachelor of Science in Information Technology student from BSIT 1A. I am someone 
+   who enjoys exploring new things, especially when it comes to computers, technology and programming.
+
+<p>Being an IT student gives me the opportunity to discover new skills and learn things that I haven't experienced 
+   before. I believe that learning takes time, and every experience helps me grow as a student.</p>
+
+</section>
+
+<hr>
+
+<section>
+<h2>Student Information</h2>
+
+<p><strong>Student ID:</strong> 2026306685</p>
+
+<p><strong>Age:</strong> 18 years old</p>
+
+<p><strong>Date of Birth:</strong> April 5, 2008</p>
+
+<p><strong>Course:</strong> BS Information Technology</p>
+
+<p><strong>Section:</strong> BSIT-1A</p>
+
+<p><strong>Group:</strong> 4</p>
+
+<p><strong>Campus:</strong> USTP-Oroquieta City</p>
+</section>
+
+<hr>
+
+<section>
+<h2>01 · PROBLEM ANALYSIS</h2>
+
+<b><p>My Assigned Situation Problem</p></b>
+
+<p>A school records the donations from 10 donors. Create a program that analyzes the donations and counts how many 
+   donors contributed ₱500 or above.</p>
+</section>
+
+<section>
+    <h2>02 · SOURCE CODE</h2>
+
+    <b><p>C Programming Language - Solution</p></b>
+
+    <pre><code>#include &lt;stdio.h&gt;
+
+#include <stdio.h>
+
+int main() {
+    int donation[10];
+    int total = 0;
+    int highest, lowest;
+    int count = 0;
+    float average;
+
+    
+    for (int i = 0; i < 10; i++) {
+        printf("Enter donation of donor %d: ", i + 1);
+        scanf("%d", &donation[i]);
+
+        total += donation[i];
+
+   
+        if (donation[i] >= 500) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    
+    highest = donation[0];
+    lowest = donation[0];
+
+    for (int i = 1; i < 10; i++) {
+        if (donation[i] > highest) {
+            highest = donation[i];
+        }
+
+        if (donation[i] < lowest) {
+            lowest = donation[i];
+        }
+    }
+
+    
+    average = total / 10.0;
+
+    
+    printf("\n===== DONATION ANALYSIS =====\n");
+
+    printf("\nDonations:\n");
+    for (int i = 0; i < 10; i++) {
+        printf("Donor %d: P%d\n", i + 1, donation[i]);
+    }
+
+    printf("\nTotal Donations: P%d\n", total);
+    printf("Average Donation: P%.2f\n", average);
+    printf("Highest Donation: P%d\n", highest);
+    printf("Lowest Donation: P%d\n", lowest);
+    printf("Donors who contributed P500 or above: %d\n", count);
+
+    return 0;
+}
+</code></pre>
+
+<section1>
+<h2>03 · FINAL OUTPUT</h2>
+
+<img class="sample-output-image"
+     src="jashss.png"
+     alt="School Donation Analyzer C Source Code">
+
+</section1>
+
+<section>
+<h2>My Academic Subjects</h2>
+
+<article>
+<h3>IT111 - Introduction to Computing</h3>
+
+<p>This subject introduces the basic concepts of computing, computer systems, and information 
+   technology. Visit our IT111 - SENSE AND EMPATHIZE CHALLENGE.</p>
+
+<p><a href="it111.html">
+View My IT111 Introduction in Computing portfolio</a></p>   
+</article>
+
+<article>
+<h3>IT112 - Computer Programming 1</h3>
+
+<p>This subject develops programming knowledge, logical thinking, and problem-solving skills
+   through the C programming language.</p>
+
+<p><a href="it112.html">
+View My IT112 Computer Programming Portfolio</a></p>
+</article>
+</section>
+
+<hr>
+
+<section>
+<h2>My Learning Goals</h2>
+
+<p>Most importantly, I hope to improve my problem-solving skills, creativity, and logical thinking. I know I still 
+   have a lot to learn, but I'm willing to keep practicing, exploring, and challenging myself to become a better 
+   IT student.</p>
+</section>
+
+</main>
+
+<hr>
+
+<footer>
+    <b><p>Jashmen P. Comighod</p>
+    <p>GROUP 04 · BSIT 1A</p>
+    <p>USTP Oroquieta City Campus</p>
+    <p>2026 Student Portfolio</p></b>
+    </footer>
+
+<nav class="bottom-navigation">
+    <a href="index.html">← Back to Homepage</a>
+</nav>
+
+</body>
+</html>
