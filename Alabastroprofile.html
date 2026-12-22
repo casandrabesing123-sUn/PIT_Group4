@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Marvin Jr. M. Alabastro | BSIT Student Profile</title>
+
+<style>
+/* GENERAL DESIGN */
+
+body {
+    background-color: #eadede;
+    color: #432b2b;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #8b4545, #542b2b);
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+    border: 2px solid #542b2b;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(70, 25, 25, 0.25);
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 18px;
+}
+
+nav a {
+    display: inline-block;
+    color: #713b3b;
+    background-color: #f3e9e9;
+    text-decoration: none;
+    padding: 9px 18px;
+    margin: 5px;
+    border: 1px solid #c9aaaa;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #713535;
+    color: white;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* SECTIONS */
+section {
+    background-color: #fcf9f9;
+    border: 2px solid #d6bebe;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(70, 25, 25, 0.10);
+}
+
+/* SECTION HEADINGS */
+section h2 {
+    color: #804444;
+    border-bottom: 2px solid #d6bebe;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+/* WELCOME BOX */
+.welcome-box {
+    background-color: #eadada;
+    border: 2px solid #bd9292;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 22px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(70, 25, 25, 0.12);
+}
+
+.welcome-box h2 {
+    color: #663535;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* PROFILE IMAGE */
+section img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #a87575;
+    box-shadow: 0 0 15px rgba(115, 55, 55, 0.35);
+    display: block;
+    margin: 20px auto;
+}
+
+/* PROFILE INFORMATION */
+.profile-info {
+    background-color: #f2e8e8;
+    border: 2px solid #c9aaaa;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(70, 25, 25, 0.12);
+}
+
+.profile-info h3 {
+    color: #784040;
+    margin-bottom: 8px;
+    font-size: 23px;
+}
+
+.profile-info p {
+    margin: 6px 0;
+}
+
+/* ABOUT ME */
+section:nth-of-type(2) {
+    border-top: 6px solid #955858;
+}
+
+/* STUDENT INFORMATION */
+section:nth-of-type(3) {
+    border-top: 6px solid #713535;
+}
+
+section:nth-of-type(3) p {
+    background-color: #f3eaea;
+    border: 1px solid #d6bebe;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 10px 0;
+}
+
+/* SOURCE CODE DISPLAY */
+pre {
+    background-color: #f3eaea;
+    border: 1px solid #d6bebe;
+    border-left: 5px solid #713535;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+    overflow-x: auto;
+    text-align: left;
+}
+
+pre code {
+    display: block;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.8;
+    white-space: pre;
+    color: #432b2b;
+    text-align: left;
+}
+
+/* SECOND PICTURE - SAMPLE OUTPUT ONLY */
+
+.sample-output-image {
+    width: 650px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 25px auto;
+    border-radius: 15px;
+}
+
+/* SUBJECTS */
+article {
+    background-color: #f3eaea;
+    border: 1px solid #d6bebe;
+    border-left: 5px solid #713535;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+article h3 {
+    color: #784040;
+}
+
+article a {
+    color: #663535;
+    font-weight: bold;
+}
+
+/* LEARNING GOALS */
+section ul {
+    padding-left: 25px;
+}
+
+section li {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(135deg, #8b4545, #542b2b);
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+    border: 2px solid #542b2b;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+/* HOVER EFFECT */
+section,
+article {
+    transition: 0.3s ease;
+}
+
+section:hover,
+article:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(70, 25, 25, 0.20);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    header {
+        padding: 18px;
+    }
+
+    .profile-info {
+        padding: 14px;
+    }
+
+}
+</style>
+</head>
+
+<body>  
+<header>
+    <h1>GROUP 04 · BSIT 1A</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="IT112.html">My Profile</a>
+        <a href="IT111.html">IT111</a>
+        <a href="IT112.html">IT112</a>
+    </nav>
+</header>
+
+<hr>
+
+<main>
+
+<section>
+<div class="welcome-box">
+    <h2>Welcome to My Portfolio :|</h2>
+</div>
+
+<center>
+<img src="marvin.jpg" alt="Marvin Jr. M. Alabastro">
+</center>
+
+<div class="profile-info">
+<h1>MARVIN JR. M. ALABASTRO</h1>
+
+<p>BSIT 1A | Group 04</p>
+
+<p>Bachelor of Science in Information Technology</p>
+
+<h2>University of Science and Technology of Southern Philippines
+                - Oroquieta City Campus</h2>
+
+<p>Welcome to my student portfolio. This website shows some information about me, my school activities, and my 
+   experiences as an IT student.</p>
+</div>
+</section>
+
+<hr>
+
+<section>
+<h2>About Me</h2>
+
+<p>Hi! I'm Marvin Jr. M. Alabastro, a BSIT 1A student. I am interested in computers, technology, and programming. 
+   I enjoy discovering new things, especially when it comes to understanding how technology works and how it can 
+   be used in different ways.</p>
+
+<p>As a student, I know that I still have a lot to learn and improve.  I always try my best to gain new knowledge 
+   and develop my skills little by little.</p>
+</section>
+
+<hr>
+
+<section>
+<h2>Student Information</h2>
+
+<p><strong>Student ID:</strong> 2026306703</p>
+
+<p><strong>Age:</strong> 18 years old</p>
+
+<p><strong>Date of Birth:</strong> October 8, 2008</p>
+
+<p><strong>Course:</strong> BS Information Technology</p>
+
+<p><strong>Section:</strong> BSIT-1A</p>
+
+<p><strong>Group:</strong> 4</p>
+
+<p><strong>Campus:</strong> USTP-Oroquieta City</p>
+</section>
+
+<hr>
+
+<section>
+<h2>01 · PROBLEM ANALYSIS</h2>
+
+<b><p>My Assigned Situation Problem</p></b>
+
+<p>A hotel records the revenue from 10 room bookings. Create a program that analyzes the revenue and counts how 
+   many bookings generated ₱2,000 or above.</p>
+</section>
+
+<section>
+    <h2>02 · SOURCE CODE</h2>
+
+    <b><p>C Programming Language - Solution</p></b>
+
+    <pre><code>#include &lt;stdio.h&gt;
+
+#include <stdio.h>
+
+int main() {
+    int revenue, count = 0;
+
+    printf("Hotel Booking Revenue Analyzer\n");
+
+    for(int i = 1; i <= 10; i++) {
+        printf("Enter revenue for booking %d: ", i);
+        scanf("%d", &revenue);
+
+        if(revenue >= 2000) {
+            count++;
+        }
+    }
+
+    printf("\nNumber of bookings with revenue of 2000 or above: %d", count);
+
+    return 0;
+}
+</code></pre>
+
+<section1>
+<h2>03 · FINAL OUTPUT</h2>
+
+<img class="sample-output-image"
+     src="marvinss.png"
+     alt="Warehouse Material Quantity Analyzer C Source Code">
+
+</section1>
+
+<section>
+<h2>My Academic Subjects</h2>
+
+<article>
+<h3>IT111 - Introduction to Computing</h3>
+
+<p>This subject introduces the basic concepts of computing, computer systems, and information 
+   technology. Visit our IT111 - SENSE AND EMPATHIZE CHALLENGE.</p>
+
+<p><a href="it111.html">
+View My IT111 Introduction in Computing portfolio</a></p>   
+</article>
+
+<article>
+<h3>IT112 - Computer Programming 1</h3>
+
+<p>This subject develops programming knowledge, logical thinking, and problem-solving skills
+   through the C programming language.</p>
+
+<p><a href="it112.html">
+View My IT112 Computer Programming Portfolio</a></p>
+</article>
+</section>
+
+<hr>
+
+<section>
+<h2>My Learning Goals</h2>
+
+<p>My goal is to learn more about programming, improve my computer skills, and understand more about technology. I 
+   also want to gain more knowledge and experience as I continue my studies.</p>
+</section>
+
+</main>
+
+<hr>
+
+<footer>
+    <b><p>Marvin Jr. M. Alabastro</p>
+    <p>GROUP 04 · BSIT 1A</p>
+    <p>USTP Oroquieta City Campus</p>
+    <p>2026 Student Portfolio</p></b>
+    </footer>
+
+<nav class="bottom-navigation">
+    <a href="index.html">← Back to Homepage</a>
+</nav>
+
+</body>
+</html>
